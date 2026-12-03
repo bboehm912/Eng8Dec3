@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swiss Family Robinson – Chapter 10: A Visit to Tentholm</title>
+<style>
+:root{--g:#2f6b3f;--g2:#e7f3e9;--sand:#fbf6e9;--ink:#1f2a24;--ok:#1d8a3a;--bad:#c0392b;--acc:#c98a1b}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Segoe UI',serif;background:var(--sand);color:var(--ink);line-height:1.5}
+header{background:var(--g);color:#fff;padding:20px 24px}
+header h1{margin:0;font-size:1.7rem}header p{margin:4px 0 0;opacity:.9}
+.bar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fff;padding:8px 24px;border-bottom:2px solid var(--g2);position:sticky;top:0;z-index:5}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav button{border:2px solid var(--g);background:#fff;color:var(--g);padding:7px 12px;border-radius:20px;font:inherit;font-size:.9rem;cursor:pointer}
+nav button[aria-selected=true]{background:var(--g);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.chip:focus-visible,.spot:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#score{font-weight:bold;color:var(--g)}
+main{max-width:900px;margin:20px auto;padding:0 16px 60px}
+section{display:none;background:#fff;border-radius:12px;padding:22px;box-shadow:0 2px 8px #0002}
+section.on{display:block}
+h2{margin-top:0;color:var(--g)}
+.btn{background:var(--g);color:#fff;border:0;padding:9px 16px;border-radius:8px;font:inherit;cursor:pointer;margin:6px 6px 0 0}
+.btn.alt{background:#fff;color:var(--g);border:2px solid var(--g)}
+.fb{min-height:1.4em;font-weight:bold;margin-top:8px}.ok{color:var(--ok)}.bad{color:var(--bad)}
+.card{border:2px solid var(--g2);border-radius:10px;padding:12px 14px;margin:12px 0}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{border:2px solid #cfd8d1;background:#fff;border-radius:8px;padding:8px 12px;text-align:left;font:inherit;cursor:pointer}
+.opt:hover{background:var(--g2)}.opt.right{border-color:var(--ok);background:#e3f6e8}.opt.wrong{border-color:var(--bad);background:#fbe5e2}
+.seq li{list-style:none;margin:6px 0;display:flex;gap:8px;align-items:center;background:var(--g2);border-radius:8px;padding:8px 10px}
+.seq li span{flex:1}.seq button{border:1px solid var(--g);background:#fff;border-radius:6px;cursor:pointer;padding:2px 9px}
+.seq ol{padding:0}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.chip{display:block;width:100%;border:2px solid var(--g);background:#fff;border-radius:8px;padding:8px 10px;margin:6px 0;font:inherit;cursor:pointer;text-align:left}
+.chip.sel{background:var(--acc);color:#fff;border-color:var(--acc)}.chip.done{background:#e3f6e8;border-color:var(--ok);cursor:default}
+.chip.shake{animation:sh .3s}@keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.blank{border:0;border-bottom:2px solid var(--g);font:inherit;width:9em;text-align:center;background:#f5fbf6}
+.blank.right{border-color:var(--ok);color:var(--ok)}.blank.wrong{border-color:var(--bad);color:var(--bad)}
+.map{position:relative;background:linear-gradient(#bfe3f5,#9ad0ee);border-radius:12px;height:300px;overflow:hidden;border:2px solid var(--g)}
+.land{position:absolute;background:#7fb36b;border:2px solid #4e8a47}
+.spot{position:absolute;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;font-weight:bold;border:2px solid #fff;cursor:pointer;transform:translate(-50%,-50%)}
+.spot.done{background:var(--ok)}
+.lbl{position:absolute;font-size:.78rem;color:#234;font-style:italic}
+textarea{width:100%;min-height:130px;font:inherit;padding:10px;border:2px solid #cfd8d1;border-radius:8px}
+.plant{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}
+select{font:inherit;padding:5px;border-radius:6px}
+.small{font-size:.85rem;color:#555}
+@media print{header~*:not(main),.bar,.btn,nav{display:none}section{display:block!important;box-shadow:none;page-break-inside:avoid}}
+@media(max-width:600px){.match{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<h1>🏝️ A Visit to Tentholm</h1>
+<p>The Swiss Family Robinson · Chapter 10 · Activity Site</p>
+</header>
+<div class="bar">
+<nav id="tabs" role="tablist"></nav>
+<div id="score" aria-live="polite">Score: 0 / 0</div>
+</div>
+<main>
+
+<section id="s-intro" aria-label="Overview">
+<h2>Chapter Overview</h2>
+<p>The morning after the family's first night at their new home, they row back to the little island of <b>Tentholm</b> to collect the remaining supplies. On the way across the land they spot a patch of <b>wild potatoes</b>, and Father names plants that will be useful: pineapple, prickly cactus, aloe, vanilla and the <b>karata</b> plant, whose long fibres can be used as thread. The trip is a success, and the tired family returns to <b>Falconhurst</b>.</p>
+<div class="card"><b>Goals</b><ul><li>Recall the order of events</li><li>Use new vocabulary and plant knowledge</li><li>Think about how the family survives through resourcefulness</li></ul></div>
+<p class="small">Note: chapter numbers and titles vary between editions and abridgements. These activities follow the version where Chapter 10 is "A Visit to Tentholm." Complete the tabs in any order; the score tracks all auto-checked answers.</p>
+<button class="btn" onclick="show('quiz')">Start with the quiz →</button>
+</section>
+
+<section id="s-quiz" aria-label="Quiz"><h2>Quick Quiz</h2><div id="quizBox"></div></section>
+
+<section id="s-seq" aria-label="Sequence"><h2>Put It in Order</h2>
+<p>Use the ▲ ▼ buttons to place the events in the order they happened.</p>
+<ol id="seqList" class="seq" style="padding:0"></ol>
+<button class="btn" onclick="checkSeq()">Check Order</button><button class="btn alt" onclick="shuffleSeq()">Shuffle</button>
+<div id="seqFb" class="fb" role="status"></div></section>
+
+<section id="s-match" aria-label="Matching"><h2>Match the Plant to Its Use</h2>
+<p>Select a plant, then select its use.</p>
+<div class="match"><div id="mL"></div><div id="mR"></div></div>
+<div id="mFb" class="fb" role="status"></div><button class="btn alt" onclick="initMatch()">Reset</button></section>
+
+<section id="s-blank" aria-label="Fill in the blank"><h2>Fill in the Blanks</h2>
+<div id="blankBox"></div><button class="btn" onclick="checkBlanks()">Check</button>
+<div id="bFb" class="fb" role="status"></div></section>
+
+<section id="s-map" aria-label="Map"><h2>Explore the Map</h2>
+<p>Select each numbered spot to read about it and answer its question. (Sketch map, not to scale.)</p>
+<div class="map" id="map"></div>
+<div class="card" id="spotInfo">Select a spot on the map.</div></section>
+
+<section id="s-sort" aria-label="Classify"><h2>Fact or Inference?</h2>
+<p>A <b>fact</b> is stated in the story. An <b>inference</b> is what you conclude from clues.</p>
+<div id="sortBox"></div></section>
+
+<section id="s-write" aria-label="Writing"><h2>Write &amp; Reflect</h2>
+<div class="card"><b>Pick a prompt:</b>
+<select id="wp" aria-label="Writing prompt"></select></div>
+<textarea id="wt" aria-label="Your response" placeholder="Write 5–8 sentences..."></textarea>
+<div class="small" id="wc">0 words</div>
+<button class="btn" onclick="window.print()">Print / Save as PDF</button>
+<button class="btn alt" onclick="document.getElementById('wt').value='';wc()">Clear</button></section>
+
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const tabs=[['intro','Overview'],['quiz','Quiz'],['seq','Order'],['match','Match'],['blank','Blanks'],['map','Map'],['sort','Fact/Inference'],['write','Write']];
+let score=0,total=0;const scored=new Set();
+function award(key,ok){if(scored.has(key))return;scored.add(key);total++;if(ok)score++;$('#score').textContent=`Score: ${score} / ${total}`}
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==='s-'+id));
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===id));window.scrollTo(0,0)}
+tabs.forEach(([id,t])=>{const b=document.createElement('button');b.textContent=t;b.dataset.id=id;b.setAttribute('role','tab');b.onclick=()=>show(id);$('#tabs').appendChild(b)});
+
+// Quiz
+const quiz=[
+ {q:'Where does the family travel back to at the start of the chapter?',o:['The wrecked ship','Tentholm','Cape Disappointment','The mountains'],a:1,e:'They return to Tentholm to bring the remaining supplies.'},
+ {q:'What does Ernest notice growing on the way?',o:['Wild potatoes','Apple trees','Wheat','Coconut palms'],a:0,e:'The potatoes greatly increase their food supply.'},
+ {q:'Which plant can supply thread, as Elizabeth notices?',o:['Aloe','Vanilla','Karata','Cactus'],a:2,e:'Karata has long filaments that can be used as thread.'},
+ {q:'Why do the wild potatoes matter?',o:['They are decorations','They are a staple that adds to the food supply','They make rope','They are poisonous'],a:1,e:'A dependable staple food helps them survive long-term.'},
+ {q:'How is the family feeling when they get back to Falconhurst?',o:['Angry and afraid','Bored','Exhausted but very pleased','Lost'],a:2,e:'The trip was successful.'}];
+$('#quizBox').innerHTML=quiz.map((x,i)=>`<div class="card"><b>${i+1}. ${x.q}</b><div class="opts">${x.o.map((o,j)=>`<button class="opt" data-q="${i}" data-j="${j}">${o}</button>`).join('')}</div><div class="fb" id="qf${i}" role="status"></div></div>`).join('');
+$('#quizBox').onclick=e=>{const b=e.target.closest('.opt');if(!b)return;const i=+b.dataset.q,j=+b.dataset.j,x=quiz[i];
+ if(scored.has('q'+i))return;const ok=j===x.a;b.classList.add(ok?'right':'wrong');
+ if(!ok)b.parentNode.children[x.a].classList.add('right');
+ $('#qf'+i).className='fb '+(ok?'ok':'bad');$('#qf'+i).textContent=(ok?'Correct! ':'Not quite. ')+x.e;award('q'+i,ok)};
+
+// Sequence
+const events=['The family rows back to Tentholm for supplies','Ernest spots a patch of wild potatoes','Father names useful plants, including pineapple and vanilla','Elizabeth is interested in the karata plant\'s thread','The family returns to Falconhurst exhausted but pleased'];
+let order=[];
+function shuffleSeq(){order=events.map((_,i)=>i).sort(()=>Math.random()-.5);if(order.every((v,i)=>v===i))order.reverse();$('#seqFb').textContent='';renderSeq()}
+function renderSeq(){$('#seqList').innerHTML=order.map((v,i)=>`<li><b>${i+1}.</b><span>${events[v]}</span><button aria-label="Move up" onclick="mv(${i},-1)">▲</button><button aria-label="Move down" onclick="mv(${i},1)">▼</button></li>`).join('')}
+function mv(i,d){const j=i+d;if(j<0||j>=order.length)return;[order[i],order[j]]=[order[j],order[i]];renderSeq()}
+function checkSeq(){const n=order.filter((v,i)=>v===i).length,ok=n===events.length;
+ $('#seqFb').className='fb '+(ok?'ok':'bad');$('#seqFb').textContent=ok?'Perfect order! 🎉':`${n} of ${events.length} in the right place. Keep adjusting.`;if(ok)award('seq',true)}
+shuffleSeq();
+
+// Match
+const pairs=[['Wild potatoes','A staple food that adds to supplies'],['Karata','Long fibres usable as thread'],['Pineapple','A sweet fruit for eating'],['Vanilla bean','A flavouring from a climbing plant'],['Aloe','A plant with useful, soothing juice'],['Prickly cactus','A thorny plant, a fruit source and natural fence']];
+let selL=null,matched=0;
+function initMatch(){matched=0;selL=null;$('#mFb').textContent='';
+ const r=pairs.map((p,i)=>[p[1],i]).sort(()=>Math.random()-.5);
+ $('#mL').innerHTML=pairs.map((p,i)=>`<button class="chip" data-i="${i}" data-s="L">${p[0]}</button>`).join('');
+ $('#mR').innerHTML=r.map(p=>`<button class="chip" data-i="${p[1]}" data-s="R">${p[0]}</button>`).join('')}
+$('#s-match').onclick=e=>{const c=e.target.closest('.chip');if(!c||c.classList.contains('done'))return;
+ if(c.dataset.s==='L'){document.querySelectorAll('#mL .chip').forEach(x=>x.classList.remove('sel'));c.classList.add('sel');selL=c;return}
+ if(!selL)return($('#mFb').textContent='Pick a plant first.');
+ if(selL.dataset.i===c.dataset.i){selL.classList.remove('sel');selL.classList.add('done');c.classList.add('done');selL=null;matched++;award('m'+c.dataset.i,true);
+  if(matched===pairs.length){$('#mFb').className='fb ok';$('#mFb').textContent='All matched! 🌿'}}
+ else{award('m'+selL.dataset.i,false);c.classList.add('shake');setTimeout(()=>c.classList.remove('shake'),300)}};
+initMatch();
+
+// Blanks
+const blanks=[['The family returns to the island of ___ to collect the remaining supplies.','tentholm'],['Ernest finds a patch of wild ___.','potatoes'],['Elizabeth likes the ___ plant because its filaments make thread.','karata'],['Back at ___, the family is tired but pleased.','falconhurst']];
+$('#blankBox').innerHTML=blanks.map((b,i)=>`<p>${i+1}. ${b[0].replace('___',`<input class="blank" id="b${i}" aria-label="Blank ${i+1}" autocomplete="off">`)}</p>`).join('');
+function checkBlanks(){let n=0;blanks.forEach((b,i)=>{const el=$('#b'+i),ok=el.value.trim().toLowerCase()===b[1];el.className='blank '+(ok?'right':'wrong');if(ok)n++;if(ok||el.value.trim())award('b'+i,ok)});
+ $('#bFb').className='fb '+(n===blanks.length?'ok':'bad');$('#bFb').textContent=`${n} of ${blanks.length} correct.`}
+
+// Map
+const spots=[
+ {n:1,x:20,y:62,t:'Falconhurst (home)',d:'The family\'s new home, where they return exhausted but pleased.',q:'Why did the family leave home this morning?',o:['To gather supplies','To explore for treasure'],a:0},
+ {n:2,x:50,y:48,t:'The Crossing',d:'Their route across the water to Tentholm.',q:'What was the purpose of the journey?',o:['To bring back remaining supplies','To find another ship'],a:0},
+ {n:3,x:78,y:30,t:'Tentholm',d:'A small island where supplies were left.',q:'What did the family do at Tentholm?',o:['Collected supplies','Built a new home'],a:0},
+ {n:4,x:35,y:78,t:'The Potato Patch',d:'Ernest notices wild potatoes growing here.',q:'Who spotted the potatoes?',o:['Ernest','Jack'],a:0}];
+$('#map').innerHTML=`<div class="land" style="left:3%;top:45%;width:36%;height:48%;border-radius:40% 60% 50% 50%"></div><div class="land" style="left:70%;top:12%;width:22%;height:30%;border-radius:50%"></div><span class="lbl" style="left:45%;top:70%">~ water ~</span>`+spots.map((s,i)=>`<button class="spot" data-i="${i}" style="left:${s.x}%;top:${s.y}%" aria-label="${s.t}">${s.n}</button>`).join('');
+$('#map').onclick=e=>{const b=e.target.closest('.spot');if(!b)return;const s=spots[b.dataset.i];
+ $('#spotInfo').innerHTML=`<b>${s.n}. ${s.t}</b><p>${s.d}</p><p><i>${s.q}</i></p><div class="opts">${s.o.map((o,j)=>`<button class="opt" data-s="${b.dataset.i}" data-j="${j}">${o}</button>`).join('')}</div><div class="fb"></div>`};
+$('#spotInfo').onclick=e=>{const b=e.target.closest('.opt');if(!b)return;const i=+b.dataset.s,ok=+b.dataset.j===spots[i].a,f=$('#spotInfo .fb');
+ f.className='fb '+(ok?'ok':'bad');f.textContent=ok?'Correct!':'Try again.';if(ok){document.querySelector(`.spot[data-i="${i}"]`).classList.add('done')}award('sp'+i,ok)};
+
+// Fact / inference
+const claims=[['Ernest notices a patch of wild potatoes.','Fact'],['The family expects to stay on the island a long time.','Inference'],['Karata has filaments that can be used as thread.','Fact'],['Father is knowledgeable about plants.','Inference'],['The family is exhausted after the trip.','Fact']];
+$('#sortBox').innerHTML=claims.map((c,i)=>`<div class="card"><b>${c[0]}</b><div class="plant"><button class="btn alt" data-c="${i}" data-v="Fact">Fact</button><button class="btn alt" data-c="${i}" data-v="Inference">Inference</button><span class="fb" id="cf${i}"></span></div></div>`).join('');
+$('#sortBox').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.c,ok=b.dataset.v===claims[i][1],f=$('#cf'+i);
+ f.className='fb '+(ok?'ok':'bad');f.textContent=ok?'✔ Correct':'✘ Try the other one';award('c'+i,ok)};
+
+// Writing
+const prompts=['Father identifies many plants that could help the family. Which would you most want to find on a deserted island, and why?','How do Father and Mother\'s teamwork and planning help the family survive? Use two examples.','Write a diary entry by Ernest after the day at Tentholm.','Why might a reliable food like potatoes change the family\'s hopes and plans?'];
+$('#wp').innerHTML=prompts.map(p=>`<option>${p}</option>`).join('');
+function wc(){const t=$('#wt').value.trim();$('#wc').textContent=(t?t.split(/\s+/).length:0)+' words'}
+$('#wt').oninput=wc;
+show('intro');
+</script>
+</body>
+</html>
